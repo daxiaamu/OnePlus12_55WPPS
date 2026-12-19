@@ -1,19 +1,19 @@
 {
-  "totalDownloads": 1048,
+  "totalDownloads": 1057,
   "releases": {
     "v1.4.2": {
       "releaseId": 354511605,
-      "downloads": 982,
+      "downloads": 991,
       "status": "active",
       "firstSeen": "2026-07-15T14:48:46Z",
-      "lastSeen": "2026-12-18T08:16:38.700Z"
+      "lastSeen": "2026-12-19T07:55:30.948Z"
     },
     "v1.4.1": {
       "releaseId": 354097597,
       "downloads": 66,
       "status": "active",
       "firstSeen": "2026-07-14T21:51:53Z",
-      "lastSeen": "2026-12-18T08:16:38.700Z"
+      "lastSeen": "2026-12-19T07:55:30.948Z"
     }
   }
 }
